@@ -77,7 +77,7 @@ int main(int argc, char *argv[])
     QQuickStyle::setStyle(QStringLiteral("org.mauikit.style"));
     app.setApplicationName(QStringLiteral("qmlogout"));
     app.setApplicationDisplayName(QStringLiteral("QMLogout"));
-    app.setApplicationVersion(QStringLiteral("0.1.0"));
+    app.setApplicationVersion(QStringLiteral("0.0.1"));
     app.setQuitOnLastWindowClosed(false);
 
     const QString configPath = ensureConfigurationFile();
