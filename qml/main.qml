@@ -62,17 +62,7 @@ Window {
 
     Rectangle {
         anchors.fill: parent
-        color: Qt.rgba(0, 0, 0, OverlayOpacity)
-
-        Rectangle {
-            id: outerSurface
-            anchors.centerIn: parent
-            width: sessionCard.width + 12
-            height: sessionCard.height + 12
-            color: Qt.alpha(Maui.Theme.backgroundColor, 0.42)
-            radius: Maui.Style.radiusV + 6
-            border.width: 0
-        }
+        color: Qt.alpha(Maui.Theme.backgroundColor, OverlayOpacity)
 
         RowLayout {
             id: headerRow
@@ -140,12 +130,12 @@ Window {
         Rectangle {
             id: sessionCard
             anchors.centerIn: parent
-            width: 640
-            height: 420
-            color: Qt.alpha(Maui.Theme.backgroundColor, 0.76)
-            radius: Maui.Style.radiusV + 3
+            width: 652
+            height: 432
+            color: Maui.Theme.alternateBackgroundColor
+            radius: Maui.Style.radiusV
             border.width: 1
-            border.color: Qt.alpha(Maui.Theme.textColor, 0.10)
+            border.color: Maui.Theme.backgroundColor
 
             GridLayout {
                 anchors.fill: parent

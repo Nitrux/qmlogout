@@ -5,13 +5,13 @@
         <message>
             <source>Command not found: %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["58102a6e8804177a43ec25e4ff76ae49e4ae0fcd236dd4db4489c26b286b8edd", "contextual:a14f47a79c062649173d85d0e0040ce23c3e7a04d74af519d065cf86c897535b"]]</translatorcomment>
+TolkTolk records: [["58102a6e8804177a43ec25e4ff76ae49e4ae0fcd236dd4db4489c26b286b8edd", "contextual:593d1891defecbd16eb910010b78f0550e8f326a357b92a84a096e048d86878a"]]</translatorcomment>
             <translation>Comando non trovato: %1</translation>
         </message>
         <message>
             <source>Could not start: %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c0d6354dbf5bdd883ce259bb56518e5d6a00b2cf38063c6c090b838a666049f1", "contextual:6976ab525c4b740e2685f0f26636d61690626c822be90ab47b8f88f475b6f044"]]</translatorcomment>
+TolkTolk records: [["c0d6354dbf5bdd883ce259bb56518e5d6a00b2cf38063c6c090b838a666049f1", "contextual:29b62c60e23313022ae23dde45812aa3d883895a2fd934232eb7b6f8913e4b11"]]</translatorcomment>
             <translation>Non è stato possibile avviare: %1</translation>
         </message>
     </context>
@@ -20,61 +20,61 @@ TolkTolk records: [["c0d6354dbf5bdd883ce259bb56518e5d6a00b2cf38063c6c090b838a666
         <message>
             <source>Logout</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["00270cf63f93c307e7e9d2cc7e639fa50aca58eeb64be3266a798c9c19535219", "contextual:cb4a60f1345c3b44cb6a359db4f259d5339bec7d78141eb64ef40c61dcd1bdf3"]]</translatorcomment>
+TolkTolk records: [["00270cf63f93c307e7e9d2cc7e639fa50aca58eeb64be3266a798c9c19535219", "contextual:06f63eae818dcc141544eb2619e9c2ff1b85b2dfc1cc634cc7593d204c456fda"]]</translatorcomment>
             <translation>logout</translation>
         </message>
         <message>
             <source>Lock</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0c030586945fe504b604ecc2e875c38ede400cd5cd73da9730302162e6b02c6f", "contextual:56ffc44b74f6369b569bcbad5418f9948a4703f5ea52ca6a2981346cbafbeba1"]]</translatorcomment>
-            <translation>lock</translation>
+TolkTolk records: [["921bf2a8ebec42c97f4eb6f72a2aa0c327b701941ee3852c5db63a6ccdfbb2a4", "contextual:f6fd650770303f91c6317a7e42e4e1c9eb2be972712d4e6da62f1043bdcc8fb5"]]</translatorcomment>
+            <translation>Blocca</translation>
         </message>
         <message>
             <source>Reboot</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["92bf8ea876da2855facd9e176e481364a9e1d709c9bbfe6e2bd8109bcf7ed20a", "contextual:9c0005f9a9ccffb950564cafb641f976d7d20df7fc6c28c32b526a183442c427"]]</translatorcomment>
-            <translation>reboot</translation>
+TolkTolk records: [["6def67b23bf2eeff45494ec194c33c9f08dfd7e1478704df36a2be1ec3aea1ef", "contextual:34994869a19fe07ca5223f5290d57abbd646e117c6e0fdaefd715acede0e2ed2"]]</translatorcomment>
+            <translation>Riavviare</translation>
         </message>
         <message>
             <source>Suspend</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f516e6c26493093647485274a45fd4a485a04632be8924c2769f885ee58f9da8", "contextual:f245998702dfc1e177b9816c455d40cdf369ea73c6cc57a26959d5a1327992a7"]]</translatorcomment>
-            <translation>suspend</translation>
+TolkTolk records: [["666d9bed1920f75e6cfe408aabe078a3f1ded72c883d5f6f2d17718e2d463ae8", "contextual:f61c0d4622be7d585176ee6be23a9e805ca11bfac26907870ae9be4c3692f9e2"]]</translatorcomment>
+            <translation>Sospensione</translation>
         </message>
         <message>
             <source>Hibernate</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ec34a1012c4c7f7adffd0e276dd4b75ef5ca950f2caa4a5d39b3a20562b9fddc", "contextual:d1accc5fb3f4c28e5efd5629bdce97d1cede430864cd2a7ad6342ca8dcf6c019"]]</translatorcomment>
-            <translation>hibernate</translation>
+TolkTolk records: [["48aebdae1f743f467ada6a529a8877718e5b330a603afb61143b47ceb4af95bf", "contextual:5327eda62392d88cec96b0f438215cccab5c17d7952e3363509df4a903d98cc3"]]</translatorcomment>
+            <translation>Hibernare</translation>
         </message>
         <message>
             <source>Shutdown</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["08434ba9cdf55a02284e2913400586cd289878e0f055f7bb0b07ce392caeb989", "contextual:a87dfa5fc5c7f8f86e0aaf8b00d65e231fbca9a2a1329fdd5c5876ae26e4a832"]]</translatorcomment>
-            <translation>shutdown</translation>
+TolkTolk records: [["ed677a02220d5b8643f095b9cf83ac8fc5e3395bb216a6940ef58e5860f8f8c4", "contextual:615f69a2b03536276a323ccc0e9d355aa72483d2c35892f5f0a7a57e9e9fb09a"]]</translatorcomment>
+            <translation>Shutdown</translation>
         </message>
         <message>
             <source>Select Action</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3676800cd56a15b055c17b81778bd4b5b6fcb57adc70eade322562bf3664a9e3", "contextual:2f3bc6799dcb8b565e466d371356dd7fa60b1e1eee55b37329452ffdbe4ab58d"]]</translatorcomment>
-            <translation>Select Action</translation>
+TolkTolk records: [["4bfbc7d02e48c71d95119b98c93f88ee3626fbcf049a6d01624309c0236f17fc", "contextual:322d90de72e89a2520df39a63028c15d5d45ef1da30b9661bbc4f9707309fe80"]]</translatorcomment>
+            <translation>Scegli un’azione</translation>
         </message>
         <message>
             <source>Choose a session management action within &lt;b&gt;%1&lt;/b&gt; seconds.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["aa645ff825449099556103fea820fcb804560a4a750401ff54206466c28a620c", "contextual:4dd66e261153148c48d832737cc814a97d2b17a5fd1956316aa7ffba90ed626f"]]</translatorcomment>
+TolkTolk records: [["aa645ff825449099556103fea820fcb804560a4a750401ff54206466c28a620c", "contextual:412a5b0b4aa08bbf742d9b2cd094d7f3ff71e1d8488a9537788f903a12a786f9"]]</translatorcomment>
             <translation>Scegli un’azione di gestione della sessione entro &lt;b&gt;%1&lt;/b&gt; secondi.</translation>
         </message>
         <message>
             <source>Uptime: %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ee4e8c3240ae7778f64a578a88b7eba145b4ef84c671d30b95695dc2e544aa1a", "contextual:76426f550a38d5772aacd6e51140251b10d027a6c561566b2ba03c79157803b1"]]</translatorcomment>
+TolkTolk records: [["ee4e8c3240ae7778f64a578a88b7eba145b4ef84c671d30b95695dc2e544aa1a", "contextual:c94ab61f45419cd2c81a16de67dd4449935a984cdb7fba409292ec0221127cde"]]</translatorcomment>
             <translation>Tempo di funzionamento: %1</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["18c9d912a21072ddff188e816624629685101130d7b2abd498114a8a45236727", "contextual:93cff07ec36d0c3684ae4e15d2441dafa7ee739261a5500045fd114d4353ecaf"]]</translatorcomment>
+TolkTolk records: [["18c9d912a21072ddff188e816624629685101130d7b2abd498114a8a45236727", "contextual:df5403d6f213368a29bcfe179444ca70c7f562ef12938783175ee829c1eb20cb"]]</translatorcomment>
             <translation>Annulla</translation>
         </message>
     </context>
