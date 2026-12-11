@@ -56,25 +56,25 @@ TolkTolk records: [["5a1bcec377c9c385502a81c2ba59fc293aa9909f5900fcccfcfb242283c
         <message>
             <source>Select Action</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0478cdb01b43ad81ce17a034f9139aba67b069ce3727690274329f681e2259d2", "contextual:0b4725b71816c15ed109071b16e6ed6bd9f81fbb1b40bf34c50225e2c7dba9fa"]]</translatorcomment>
+TolkTolk records: [["0478cdb01b43ad81ce17a034f9139aba67b069ce3727690274329f681e2259d2", "contextual:54e2be6fc5e1f7cf9108f7922b6f5aff07b28048fa365d00c2d9c1c35028c8f4"]]</translatorcomment>
             <translation>Wählen Sie eine Aktion aus</translation>
         </message>
         <message>
             <source>Choose a session management action within &lt;b&gt;%1&lt;/b&gt; seconds.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e0c22b786d6d729c96ff57699d54c72a211bd1a30fb7094b7c3be4b0a90aaff1", "contextual:9efe9797dea109304a6be06e22e82660019cd6b21391f0d3190e8a1a737f6302"]]</translatorcomment>
+TolkTolk records: [["e0c22b786d6d729c96ff57699d54c72a211bd1a30fb7094b7c3be4b0a90aaff1", "contextual:f6ebc5ad45191b2d5e3804fed966db2c3b1fc6a1523e51b5a3f840e05b6d2f85"]]</translatorcomment>
             <translation>Wählen Sie eine Sitzungsverwaltungsaktion innerhalb von &lt;b&gt;%1&lt;/b&gt; Sekunden aus.</translation>
         </message>
         <message>
             <source>Uptime: %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["6c89986247cb409758429b4d6dec34c1e49123497603ae574e1ab12020a1ed9d", "contextual:4226e47f6e5023ee20b233c43709d8f9f651a433d268484a2add4d0c9df6fcc7"]]</translatorcomment>
+TolkTolk records: [["6c89986247cb409758429b4d6dec34c1e49123497603ae574e1ab12020a1ed9d", "contextual:146b233830fbd26dc2b3058a0aacbca39e6c539a06fed50dc2467471da0404c6"]]</translatorcomment>
             <translation>Betriebszeit: %1</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f7ff1178af202f6ffb67b9572c3fcf88059d030657e6e07447123f4e48c78e50", "contextual:7b6b6b60a1ab19460832ed88d72ce0c65e332696048d9df5cae1f018d06bc553"]]</translatorcomment>
+TolkTolk records: [["f7ff1178af202f6ffb67b9572c3fcf88059d030657e6e07447123f4e48c78e50", "contextual:87481e3b953845562a064118cd9862e6bbd0c5df81d3828e90c400cb95fff084"]]</translatorcomment>
             <translation>Abbrechen</translation>
         </message>
     </context>

@@ -56,25 +56,25 @@ TolkTolk records: [["5acf2082d7fd4f9e66c42f51fc4255add8c1fbcd9543ce7041292b717a9
         <message>
             <source>Select Action</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e7a3535396603c8c760286e42b9681cf885d889113018a357a70fdb8fdf241b4", "contextual:b35a9fdbca92ab21d96cfd881b48383a2ae2414b94d9de07ab635bd26aad1794"]]</translatorcomment>
+TolkTolk records: [["e7a3535396603c8c760286e42b9681cf885d889113018a357a70fdb8fdf241b4", "contextual:954e16ff502f65bd2b78488df325669591a483ad10bb0c148b9c9ad61f8260cf"]]</translatorcomment>
             <translation>选择操作</translation>
         </message>
         <message>
             <source>Choose a session management action within &lt;b&gt;%1&lt;/b&gt; seconds.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d44a977e19e7da25234e4135919d0d5d39267cc94166d3f7a6d2caa137d47eb4", "contextual:aeac591d9d0b93f741cc5c71b0eb9fb62b407a303752e7df71d6f8ade495e15c"]]</translatorcomment>
+TolkTolk records: [["d44a977e19e7da25234e4135919d0d5d39267cc94166d3f7a6d2caa137d47eb4", "contextual:a10a20465431330925d5a4a20984eb3aef8db10e0b2bb78067de37faa482d263"]]</translatorcomment>
             <translation>在&lt;b&gt;%1&lt;/b&gt;秒内选择会话管理操作。</translation>
         </message>
         <message>
             <source>Uptime: %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["72c6f20ccfe877295e07b0077c6da30774b9bb8ef67fd84f723ef5f503cceda0", "contextual:c48b02001a40ecea7eb0a7cfe6fab62923336c03a97650319d5ee0f9aebd5ad9"]]</translatorcomment>
+TolkTolk records: [["72c6f20ccfe877295e07b0077c6da30774b9bb8ef67fd84f723ef5f503cceda0", "contextual:81d94d41856250481d71cba0e9a4c7783958823cef6872bc5da7398f4fb26799"]]</translatorcomment>
             <translation>运行时间：%1</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c", "contextual:9b678f8d12052c7243bede05f6678ddbab8bd40ad84361e68bc038ca286c26f2"]]</translatorcomment>
+TolkTolk records: [["2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c", "contextual:f2cda8610fdb21b33afbc8597ed58a78f4fb53471b0f3be43f6aaa47b9b264a7"]]</translatorcomment>
             <translation>取消</translation>
         </message>
     </context>
