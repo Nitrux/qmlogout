@@ -54,7 +54,7 @@ void configureLayerShellWindow(QWindow *window)
     if (!layerWindow)
         return;
 
-    layerWindow->setScope(QStringLiteral("org.maui.qmlogout"));
+    layerWindow->setScope(QStringLiteral("org.nitrux.qmlogout"));
     layerWindow->setLayer(LayerShellQt::Window::LayerOverlay);
     layerWindow->setKeyboardInteractivity(
         LayerShellQt::Window::KeyboardInteractivityExclusive);
